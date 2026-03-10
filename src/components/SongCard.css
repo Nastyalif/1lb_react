@@ -1,0 +1,35 @@
+.song-card {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #eee;
+  max-width: 320px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.song-card__title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.song-card__duration {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.song-card__hit {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  margin-bottom: 0.5rem;
+  background: #e94560;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.song-card__artists {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #a0a0a0;
+}
